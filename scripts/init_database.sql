@@ -20,7 +20,7 @@ go
 -- drop and recreate the 'DataWarehouse' db
 if exists(select 1 from sys.databases where name ='DataWarehouse')
 begin
-    alter database DataWarehouse set SIGNAL_USER WITH ROLLBACK IMMEDIATE;
+    alter database DataWarehouse set SINGAL_USER WITH ROLLBACK IMMEDIATE;
     DROP database DataWarehouse;
 end;
 go
